@@ -104,36 +104,20 @@ Airlines collect survey data on every flight, but raw rows of ratings and delays
 
 ---
 
-## 📁 Repository Structure
-
-```
-├── README.md
-├── data/
-│   ├── train.csv
-│   └── test.csv
-├── airline_satisfaction_dashboard.xlsx    # Final workbook (Power Query + PivotTables + dashboards)
-├── Airline_Passenger_Satisfaction_Presentation.pptx
-└── images/
-    ├── page1_overview.jpg
-    ├── page2_detailed_analysis.jpg
-    └── page3_insights.jpg
-
----
-
 ## 📸 Dashboard Preview
 
 ### Page 1 — Overall Summary
-![Page 1 - Overall Summary](images/page1_overview.jpg)
+![Page 1 - Overall Summary](overviewdashboard.png)
 
 *KPI cards, satisfaction distribution, satisfaction by class and delay category, with slicers for Customer Type, Class and Type of Travel. Buttons at the top jump to the other pages.*
 
 ### Page 2 — Detailed Analysis
-![Page 2 - Detailed Analysis](images/page2_detailed_analysis.jpg)
+![Page 2 - Detailed Analysis](detailedanalysis.png)
 
 *Average rating for each of the 14 services, satisfaction by class and loyalty status, and satisfaction across age groups, with Age Group and Class slicers.*
 
 ### Page 3 — Insights & Performance
-![Page 3 - Insights and Performance](images/page3_insights.jpg)
+![Page 3 - Insights and Performance](insights.jpg)
 
 *Passenger share by class, the effect of delay on satisfaction, and written key insights and recommendations.*
 
