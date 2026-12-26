@@ -152,7 +152,7 @@ Airlines collect survey data on every flight, but raw rows of ratings and delays
 
 ## 👤 Author
 
-**Saida** — Data Analytics student, Route Academy, Kozhikode
+@saida895 — Data Analytics student, Route Academy, Kozhikode
 
 ---
 
