@@ -117,18 +117,6 @@ Airlines collect survey data on every flight, but raw rows of ratings and delays
     ├── page1_overview.jpg
     ├── page2_detailed_analysis.jpg
     └── page3_insights.jpg
-```
-
-> Rename the files above to match what you actually upload. The final workbook is large (~35 MB because of the full dataset and pivot caches), so consider [Git LFS](https://git-lfs.com/) or linking to a download if GitHub rejects it.
-
----
-
-## ▶️ How to Use
-
-1. Download the workbook and open it in Excel (desktop version recommended for slicers and Power Query).
-2. Go to the **OverView**, **DetailedAnalysis** and **Insights** sheets for the three dashboard pages.
-3. Use the slicers to filter by Class, Customer Type, Type of Travel or Age Group.
-4. To see the cleaning steps, open **Data → Queries & Connections** and edit the query to view each Applied Step.
 
 ---
 
